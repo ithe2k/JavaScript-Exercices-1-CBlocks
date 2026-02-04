@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";const o=document.querySelector("#area"),r=document.querySelector("#prelist");o.addEventListener("keyup",()=>{const t=o.value.toLowerCase();for(let l=0;l<r.children.length;l++){const e=r.children[l],c=e.textContent.toLowerCase();t!==""&&c.includes(t)||t===""?e.style.color="black":e.style.color="white"}});

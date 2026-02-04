@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";const e=document.querySelector("#area"),n=document.querySelector("#wCounter"),c=document.querySelector("#chCounter");e.addEventListener("input",()=>{const t=e.value.trim(),o=e.value.replace(/\s+/g,"").length;if(c.textContent=o,t==="")n.textContent=0;else if(t.length>2){const r=t.split(/\s+/);n.textContent=r.length}});

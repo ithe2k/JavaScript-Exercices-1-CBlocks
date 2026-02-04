@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-B5Qt9EMX.js";const a=document.querySelector("#changerButton"),c=(o=1)=>{const t=Math.floor(Math.random()*256),r=Math.floor(Math.random()*256),n=Math.floor(Math.random()*256);return`rgba(${t}, ${r}, ${n},${o})`};a.addEventListener("click",o=>{document.body.style.backgroundColor=c(.5)});
